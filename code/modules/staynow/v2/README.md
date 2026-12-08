@@ -6,7 +6,6 @@
 ## Збірка та запуск тестів
 
 ```bash
-export JAVA_HOME=$(/usr/libexec/java_home -v 17)   # macOS; у Windows/Linux — задайте JAVA_HOME вручну
 mvn -q -B "-Dtest=BorysTest,MironenkoTest,MykhailenkoTest,ProtsenkoTest,VoloshynTest" test
 ```
 
