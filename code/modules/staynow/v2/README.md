@@ -7,10 +7,12 @@
 
 ```bash
 export JAVA_HOME=$(/usr/libexec/java_home -v 17)   # macOS; у Windows/Linux — задайте JAVA_HOME вручну
-mvn -q -B test
+mvn -q -B "-Dtest=BorysTest,MironenkoTest,MykhailenkoTest,ProtsenkoTest,VoloshynTest" test
 ```
 
-Звіт Surefire: `target/surefire-reports/`. Тести з тегом `ui` за замовчуванням вимкнені (`-DexcludedGroups=none` вмикає їх).
+Звіт Surefire: `target/surefire-reports/`.
+
+Для регресійного прогону Sprint 5 запускаються саме 5 JUnit-класів, перенесених зі Sprint 4: `BorysTest`, `MironenkoTest`, `MykhailenkoTest`, `ProtsenkoTest`, `VoloshynTest`. Файл `ExampleTest.java` є зразком тестів для v2 і не входить до регресійного baseline Sprint 4 → Sprint 5.
 
 ## Що всередині
 
