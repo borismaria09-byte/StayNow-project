@@ -1,0 +1,20 @@
+{
+  "id": "TC-007",
+  "utc": "2026-12-08T12:10:26.508931+00:00",
+  "browser": "156.0.8078.129",
+  "profile": {
+    "offline": false,
+    "latency": 300,
+    "downloadThroughput": 31250.0,
+    "uploadThroughput": 6250.0,
+    "connectionType": "cellular2g"
+  },
+  "status": 200,
+  "navigation": {
+    "startTime": 0,
+    "loadEventEnd": 13966.699999999953,
+    "duration": 13966.699999999953,
+    "domContentLoadedEventEnd": 11965.300000000047
+  },
+  "heading": "Welcome to Shady Meadows B&B"
+}
