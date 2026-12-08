@@ -23,7 +23,7 @@
 
 | Компонент | Значення |
 |---|---|
-| ОС | Microsoft Windows 11 Home Single Language (у PowerShell: «Майкрософт Windows 11 Домашняя для одного языка») |
+| ОС | Microsoft Windows 11 Home Single Language |
 | Версія ОС | `10.0.26300`; build **26300**; x64 |
 | Java | Microsoft OpenJDK **21.0.13.0.2 LTS** (`21.0.13.0.2+1-LTS`) |
 | Java runtime | `C:\Program Files\Microsoft\jdk-21.0.13.21-hotspot` |
