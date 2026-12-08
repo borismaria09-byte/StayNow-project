@@ -1,6 +1,14 @@
-# Контрольний прогін регресії Sprint 5
+# Контрольний прогін регресії Sprint 5 на Linux
 
 Прогін виконано 08.12.2026 на погодженому коміті [`65d6a84`](https://github.com/borismaria09-byte/StayNow-project/commit/65d6a84ab85b8c79749ff102334c13337160bd4b). Середовище прогону — Linux x86_64, Debian OpenJDK 21.0.13.1, Apache Maven 3.9.9, Surefire 3.2.5, Chromium Headless Shell і ChromeDriver 156.0.8078.129. Тут збережено 10 пар вихідних XML і TXT цього контрольного прогону.
+
+Ці звіти підтверджують додатковий контрольний прогін. Для підсумкових результатів потрібні звіти повного прогону з погодженого [середовища Windows 11](../windows-environment.md). У репозиторії є окреме [підтвердження UI-07 і UI-08 на Windows](../ui-results-mykhailenko.md).
+
+## Збирання звітів на Windows
+
+На погодженому стенді запустіть [run-regression-windows.ps1](../run-regression-windows.ps1) у PowerShell. Скрипт зробить окрему копію репозиторію на `65d6a84`, зафіксує середовище, виконає JUnit v2 та WebDriver на demo і збере ZIP на робочому столі. Якщо Maven відсутній у PATH і в каталозі з інструкції PRE-RUN, передайте шлях до `mvn.cmd` через `-MavenPath`.
+
+## Результати контрольного прогону
 
 | Набір | Період | Виконань | Passed | Failures | Errors | Skipped |
 |---|---|---:|---:|---:|---:|---:|
