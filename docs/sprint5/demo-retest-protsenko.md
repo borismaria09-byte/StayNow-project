@@ -52,3 +52,8 @@
 | **TC-037** | Back-to-back boundary dates search (`15–17.06` & `19–21.06.2027`) | `Single` room remains available on adjacent check-in/check-out dates. | **Passed** | — |
 | **TC-038** | Search availability with `Check-Out` earlier than `Check-In` (`15/06` -> `12/06/2027`) | System does not reject reversed dates and still displays room cards. | **Failed** | New Bug |
 | **TC-039** | Concurrent double-booking conflict handling (two tabs) | Second booking attempt crashes to `This page couldn't load`. | **Failed** | `Issue #10` |
+
+## 4. Follow-up retest on 2026-12-10
+
+- **TC-036 — Passed.** David Protsenko recorded that after 31 minutes of inactivity, navigation in `/admin` redirected to the Login page. The retest is recorded in the [regression log](regression-log.xlsx).
+- **TC-038 — Failed.** The reversed date-range result is linked to the existing [Issue #8](https://github.com/borismaria09-byte/StayNow-project/issues/8).
