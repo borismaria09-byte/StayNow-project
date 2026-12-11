@@ -29,9 +29,20 @@
 
 ## Повторна перевірка призначених дефектів
 
-| Issue | Висновок | Доказ |
-|---|---|---|
-| [#25](https://github.com/borismaria09-byte/StayNow-project/issues/25) | Відтворено на v2 | UT-08 і граничний випадок UT-11 для 7 днів повертають 500,00 грн замість 0,00. [Звіти Surefire](surefire-v2/) |
-| [#28](https://github.com/borismaria09-byte/StayNow-project/issues/28) | Кандидат на Verified/Closed | Усі випадки UT-07, UT-10 й UT-14 пройшли на v2. Остаточний статус погоджує КТ. [Звіти Surefire](surefire-v2/) |
-| [#4](https://github.com/borismaria09-byte/StayNow-project/issues/4) | STILL OPEN за критерієм TC-026 | У Rooms додано 999-Mir-S5, Single, Accessible, £150 і WiFi. В Our Rooms після пошуку на 21–22.12.2026 видно нову картку Single за £150 з посиланням на `/reservation/4`. Назви 999-Mir-S5 на гостьовій картці немає. |
-| [#5](https://github.com/borismaria09-byte/StayNow-project/issues/5) | STILL OPEN | Бронювання SprintFive RetestFive на 21–22.12.2026 підтверджено. У Report видно запис кімнати 101. Після кліку URL лишився `/admin/report`, деталі і дії Delete або Cancel не відобразились. |
+| Issue | Дата й виконавець | Висновок | Доказ |
+|---|---|---|---|
+| [#25](https://github.com/borismaria09-byte/StayNow-project/issues/25) | 08.12.2026, Міроненко Микита | **Reopened** | UT-08 і граничний випадок UT-11 для 7 днів повертають 500,00 грн замість 0,00. Рішення КТ підтверджено за [Windows Surefire](surefire-v2-windows/junit-v2/). |
+| [#28](https://github.com/borismaria09-byte/StayNow-project/issues/28) | 08.12.2026, Міроненко Микита | **Verified/Closed** | Усі випадки UT-07, UT-10 й UT-14 пройшли на v2. Рішення КТ підтверджено за [Windows Surefire](surefire-v2-windows/junit-v2/). |
+| [#4](https://github.com/borismaria09-byte/StayNow-project/issues/4) | 08.12.2026, Міроненко Микита | **STILL OPEN** за критерієм TC-026 | У Rooms додано 999-Mir-S5, Single, Accessible, £150 і WiFi. В Our Rooms після пошуку на 21–22.12.2026 видно нову картку Single за £150 з посиланням на `/reservation/4`. Назви 999-Mir-S5 на гостьовій картці немає. |
+| [#5](https://github.com/borismaria09-byte/StayNow-project/issues/5) | 08.12.2026, Міроненко Микита | **STILL OPEN** | Бронювання SprintFive RetestFive на 21–22.12.2026 підтверджено. У Report видно запис кімнати 101. Після кліку URL лишився `/admin/report`, деталі й дії Delete або Cancel не відобразились. |
+
+## Додаткова перевірка demo #6 і #7
+
+**[#6 — вибір періоду в Report](https://github.com/borismaria09-byte/StayNow-project/issues/6).** На [скриншоті Давида Проценка від 09.12.2026](protsenko/issue-05-tc-029.jpg) у Report відображаються місячний календар і кнопки Today, Back та Next. Елементів для вибору початку й кінця періоду на скриншоті немає. У [звіті Давида](demo-retest-protsenko.md) TC-030 підтверджує появу бронювання в календарі за місяць. Для окремого ретесту #6 лишилося перевірити встановлення довільного діапазону в адмінпанелі. Статус GitHub — Open.
+
+**[#7 — узгодженість гостьових форм](https://github.com/borismaria09-byte/StayNow-project/issues/7).** Контрольний ретест 12.12.2026 за київським часом, віддалений Chrome, зовнішній demo Restful Booker Platform v2.2. Відповідальний за запис результату — Міроненко Микита. Результат — **STILL OPEN**.
+
+1. У Send Us a Message натиснуто Submit із порожніми полями. Підписи Name, Email, Phone, Subject та Message розміщені над полями. Серед повідомлень є `Name may not be blank` і `Email may not be blank`.
+2. У картці Single відкрито Book now → Reserve Now. У формі є placeholders Firstname, Lastname, Email і Phone з іконками. Після повторного Reserve Now з порожніми полями з’явилися `Firstname should not be blank`, `must not be empty` і `size must be between 11 and 21`.
+
+Червоний стиль повідомлень, який зафіксував Давид у TC-032, збігається в обох формах. За U-20 перевіряються також розміщення підписів і формат повідомлень. Ці відмінності відтворилися. Бронювання й повідомлення не створено.
