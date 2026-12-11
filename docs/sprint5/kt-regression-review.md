@@ -63,3 +63,7 @@
 - [Issue #2](https://github.com/borismaria09-byte/StayNow-project/issues/2) **Verified/Closed** за ретестами TC-006 і TC-037.
 - Унікальних дефектів: **17**, із них **5 Closed/Verified** та **12 Open/Reopened**. Дублікат #33 не враховується як окремий дефект.
 - Усі 39 ручних TC отримали результат; однак **NO-GO** визначається низьким case-based PR (83,58%) і відкритою регресією #31.
+
+## Підсумок інтеграції гілок, 11.12.2026
+
+Конфлікт PR #32 усунуто merge-комітом `32fd0298bd5b95f6c23206c7c1dc951a4acd9dc7` з двома батьківськими комітами: PR-гілка та остання `main` на момент інтеграції. Файли `regression-log.xlsx`, `traceability-matrix.xlsx`, `quality-report-sections-6-8.docx` з PR збережено на основних шляхах, попередні main-версії — в [archive/main-2026-12-11/](archive/main-2026-12-11/). Поточний [regression-log-consolidated.xlsx](regression-log-consolidated.xlsx) — ідентична копія поточного `regression-log.xlsx`; стару версію 32/6/1 збережено як [архів](archive/prior-consolidated-before-TC036.xlsx). Рішення за метриками: ручні 33/6, 39/39 виконано; case-based PR 56/67 = 83,58%; **NO-GO**. Канонічний інтегрований звіт: [quality-report.md](quality-report.md). PR залишається Draft для рецензії; `main` цим оновленням не змінювали.
