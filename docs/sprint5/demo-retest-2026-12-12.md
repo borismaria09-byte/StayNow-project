@@ -1,0 +1,29 @@
+# Sprint 5 — контрольна перевірка 14 дефектів
+
+12.12.2026 перевірено шість дефектів модуля й вісім demo-дефектів зі Sprint 3–4. Для шести модульних і трьох demo-дефектів є нові результати. Для решти п’яти звірено первинні командні ретести Sprint 5. Demo #6 і #7 поза обсягом цієї перевірки.
+
+## Модуль StayNow v2
+
+Тести Sprint 4 на погодженому коміті [`65d6a84`](https://github.com/borismaria09-byte/StayNow-project/commit/65d6a84ab85b8c79749ff102334c13337160bd4b) повторно виконано на Linux із Java 21, ECJ 3.38.0 та JUnit Platform Console 1.10.2. Дев’ять тестових методів дали **22 виконання, 19 Passed і 3 Failed**. Основний Windows-прогін у репозиторії збережено. [Новий лог JUnit](evidence/retest-2026-12-12/module-junit.log) · [Surefire Windows](surefire-v2-windows/junit-v2/)
+
+| Issue | Тести | Результат від 12.12.2026 |
+|---|---|---|
+| [#12](https://github.com/borismaria09-byte/StayNow-project/issues/12) | UT-17 | **Reopened.** Для дати заїзду в минулому список помилок порожній. |
+| [#13](https://github.com/borismaria09-byte/StayNow-project/issues/13) | UT-19 | **Verified/Closed.** Вартість округлюється за HALF_UP. |
+| [#19](https://github.com/borismaria09-byte/StayNow-project/issues/19) | UT-13 | **Verified/Closed.** Бронювання рівно на 30 ночей прийнято. |
+| [#25](https://github.com/borismaria09-byte/StayNow-project/issues/25) | UT-08, UT-11 | **Reopened.** Дві перевірки для скасування за 7 днів отримали 500,00 грн за очікуваних 0,00 грн. |
+| [#26](https://github.com/borismaria09-byte/StayNow-project/issues/26) | UT-12 | **Verified/Closed.** Стикові дати приймаються, а перетини відхиляються. |
+| [#28](https://github.com/borismaria09-byte/StayNow-project/issues/28) | UT-07, UT-10, UT-14 | **Verified/Closed.** Пройшли перевірки п’ятничної надбавки й підсумкової ціни. |
+
+## Зовнішній demo Restful Booker Platform
+
+| Issue | Дата й джерело | Фактичний результат |
+|---|---|---|
+| [#1](https://github.com/borismaria09-byte/StayNow-project/issues/1) | 09.12.2026, Проценко Давид | **STILL OPEN.** У меню адмінпанелі відсутні Help і Documentation. [Звіт](demo-retest-protsenko.md) |
+| [#2](https://github.com/borismaria09-byte/StayNow-project/issues/2) | 12.12.2026, контроль на demo у віддаленому Chrome | **Відтворено.** Після підтвердження Single на 26–28.12.2026 та пошуку на 27–29.12.2026 картка того самого номера `/reservation/1` лишилася доступною. Попередній ретест мав результат Fixed, тому новий результат потребує перегляду поточного статусу Closed. [Результат пошуку](evidence/retest-2026-12-12/demo-02-overlap.jpg) |
+| [#3](https://github.com/borismaria09-byte/StayNow-project/issues/3) | 08.12.2026, Міроненко Микита | **STILL OPEN.** За обмеження 2G зафіксовано 13 966,7 мс при порозі 3 000 мс. [Виміри](evidence/mironenko/TC-007.json) |
+| [#4](https://github.com/borismaria09-byte/StayNow-project/issues/4) | 09.12.2026, Проценко Давид | **STILL OPEN.** Гостьова картка нового номера за £150 показала тип Single без заданої в адмінпанелі назви. [Звіт](demo-retest-protsenko.md) · [Скриншот](protsenko/issue-04-tc-026.jpg) |
+| [#5](https://github.com/borismaria09-byte/StayNow-project/issues/5) | 09.12.2026, Проценко Давид | **STILL OPEN.** Клік по бронюванню в Report не відкрив деталі й дії видалення. [Звіт](demo-retest-protsenko.md) · [Скриншот](protsenko/issue-05-tc-029.jpg) |
+| [#8](https://github.com/borismaria09-byte/StayNow-project/issues/8) | 12.12.2026, контроль на demo у віддаленому Chrome | **STILL OPEN.** Після Check Availability із заїздом 24.12.2026 і виїздом 13.12.2026 відображалися три доступні картки. Інтерфейс не показав помилки порядку дат. [Скриншот](evidence/retest-2026-12-12/demo-08-reversed-dates.jpg) |
+| [#9](https://github.com/borismaria09-byte/StayNow-project/issues/9) | 08.12.2026, Михайленко Ростислав | **NOT REPRODUCED.** Після 29 хв без дій розділ Messages відкрився без повторного входу. Джерело містить текстове підтвердження виконавця. [Звіт](demo-retest-mykhailenko.md#issue-9--перевірка-тривалості-сесії-адміністратора) |
+| [#10](https://github.com/borismaria09-byte/StayNow-project/issues/10) | 12.12.2026, контроль на demo у віддаленому Chrome | **Конфлікт усе ще обробляється некоректно.** Друга вкладка показала Booking Confirmed для того самого Single і дат 26–28.12.2026 після підтвердження першої броні. Раніше в цьому сценарії фіксували загальну сторінку помилки. Зафіксовано поведінку інтерфейсу. [Друге підтвердження](evidence/retest-2026-12-12/demo-10-second-confirmation.jpg) |
