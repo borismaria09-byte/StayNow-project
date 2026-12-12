@@ -16,4 +16,4 @@
 
 - UT-01 — [Surefire v1](surefire-v1/TEST-ua.kpi.tzyapz.staynow.ProtsenkoTest.xml) і [Surefire v2 Windows](surefire-v2-windows/junit-v2/TEST-ua.kpi.tzyapz.staynow.ProtsenkoTest.xml).
 - UT-18 — [Surefire v1](surefire-v1/TEST-ua.kpi.tzyapz.staynow.MykhailenkoTest.xml) і [Surefire v2 Windows](surefire-v2-windows/junit-v2/TEST-ua.kpi.tzyapz.staynow.MykhailenkoTest.xml).
-- [Середовище основного прогону](surefire-v2-windows/environment.txt) і [додатковий Linux-прогін](surefire-v2/).
+- [Середовище основного прогону](surefire-v2-windows/environment.txt) і [додатковий Linux-прогін](https://github.com/borismaria09-byte/StayNow-project/tree/078e58cf5f236eb9b8c6a8e82ae104940984be35/docs/sprint5/surefire-v2).
