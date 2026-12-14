@@ -5,7 +5,7 @@
 **Тип перевірки:** повторний запуск UI/WebDriver-тестів Sprint 4 на поточному **зовнішньому demo-застосунку**  
 **Результат:** **2/2 PASS**, Failures = **0**, Errors = **0**, Skipped = **0**, `BUILD SUCCESS`, процес Maven = **0**  
 **Джерело фактичних даних:** консольний вивід PowerShell, наданий виконавцем 08.12.2026.  
-**Статус доказів:** агрегований підсумок підтверджено консольним виводом; локальні файли Surefire XML/TXT та повний лог поки **не додані до репозиторію**.
+**Статус доказів:** первинний індивідуальний прогін 08.12 підтверджено консольним виводом PowerShell; його повний локальний лог не збережено в репозиторії. Окремо на `main` збережено Windows Surefire XML/TXT для `MykhailenkoUiTest` (2 tests, 0 failures, 0 errors, 0 skipped) як частину загального UI-прогону 09.12. Це додатковий архівний доказ, а не первинний лог 08.12.
 
 ## Середовище і версія
 
@@ -55,12 +55,15 @@ Maven exit code: 0
 
 **Попередження:** Selenium/CDP не знайшов реалізацію для Chrome 158 (`Unable to find CDP implementation matching 158`). Це попередження, не помилка тестів; обидва сценарії виконано успішно.
 
-## Локальні докази та подальші дії
+## Докази та подальші дії
 
-- Повний консольний лог на ПК виконавця: `C:\Users\Admin\AppData\Local\Temp\staynow-ui07-ui08.log`.
-- XML/TXT Maven Surefire після запуску за замовчуванням: `D:\lab5Tzyaps\StayNow-project\target\surefire-reports\TEST-ua.kpi.tzyapz.staynow.ui.MykhailenkoUiTest.xml` і однойменний `.txt` файл.
-- Для повного архівування потрібно додати **саме ці файли**, перевіривши дату та SHA запуску, до погодженої папки артефактів Sprint 5; не замінювати ними XML-звіти **v2 JUnit**, які має підготувати Міроненко М.
-- Окремо залишаються до перевірки demo Issues [#8](https://github.com/borismaria09-byte/StayNow-project/issues/8), [#9](https://github.com/borismaria09-byte/StayNow-project/issues/9), [#10](https://github.com/borismaria09-byte/StayNow-project/issues/10) та module Issues [#12](https://github.com/borismaria09-byte/StayNow-project/issues/12), [#13](https://github.com/borismaria09-byte/StayNow-project/issues/13).
+- Первинний PowerShell-лог індивідуального запуску 08.12.2026 зберігався локально: `C:\Users\Admin\AppData\Local\Temp\staynow-ui07-ui08.log`. Сам файл у репозиторій не додано.
+- Додатковий архівний Windows Surefire-звіт для того самого класу тестів збережено в репозиторії:
+  - [XML: MykhailenkoUiTest](surefire-v2-windows/webdriver-demo/TEST-ua.kpi.tzyapz.staynow.ui.MykhailenkoUiTest.xml)
+  - [TXT: MykhailenkoUiTest](surefire-v2-windows/webdriver-demo/ua.kpi.tzyapz.staynow.ui.MykhailenkoUiTest.txt)
+  - Результат у збереженому звіті: 2 tests, 0 failures, 0 errors, 0 skipped.
+- Збережений XML/TXT належить до окремого загального Windows UI-прогону 09.12.2026. Його не слід подавати як оригінальний лог індивідуального запуску 08.12.2026.
+- Повторні перевірки demo Issues [#8](https://github.com/borismaria09-byte/StayNow-project/issues/8), [#9](https://github.com/borismaria09-byte/StayNow-project/issues/9), [#10](https://github.com/borismaria09-byte/StayNow-project/issues/10) описані окремо в [demo-retest-mykhailenko.md](demo-retest-mykhailenko.md). Module Issues [#12](https://github.com/borismaria09-byte/StayNow-project/issues/12) і [#13](https://github.com/borismaria09-byte/StayNow-project/issues/13) підтверджуються Windows Surefire для JUnit v2.
 - **Цей результат не є запуском JUnit-тестів на модулі v2** та не може замінювати перший прогін п'яти класів Sprint 4, призначений Міроненку М.
 
-**Висновок:** індивідуальний UI-набір Михайленка Р. у Sprint 5 пройшов **2/2 без Failures, Errors або Skipped**.
+**Висновок:** індивідуальний UI-набір Михайленка Р. у Sprint 5 пройшов **2/2 без Failures, Errors або Skipped**; додатковий архівний Windows Surefire-звіт також підтверджує 2/2 Passed.
